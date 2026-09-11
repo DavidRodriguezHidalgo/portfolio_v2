@@ -23,7 +23,7 @@ const Work = () => {
           <ListItem>
             <Meta>Stack</Meta>
             <span>
-              Ruby on Rails, React
+              Ruby on Rails, React, Astro, GraphQL, Mastra
             </span>
           </ListItem>
         </List>

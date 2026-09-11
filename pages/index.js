@@ -132,7 +132,7 @@ const Page = () => {
           </BioSection>
           <BioSection>
             <BioYear>2022&ndash;present</BioYear>
-            Factorial &ndash; senior full-stack engineer, AI lead
+            Factorial &ndash; full-stack AI engineer
           </BioSection>
         </Section>
 
