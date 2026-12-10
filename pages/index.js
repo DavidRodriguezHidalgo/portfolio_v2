@@ -109,6 +109,33 @@ const Page = () => {
           </Box>
         </Section>
 
+        {/* Projects */}
+        <Section delay={0.15}>
+          <Heading as="h3" variant="section-title">
+            Projects
+          </Heading>
+          <Text>
+            <Text as="span" fontWeight="bold">
+              Relay Hub:
+            </Text>{' '}
+            a macOS app shaped like an office floor that launches Claude Code
+            agents on Jira issues, lets me answer their questions from one
+            window, tracks my pull requests and their CI, and reminds me of
+            upcoming meetings. TypeScript, Electron and a Swift calendar helper.
+          </Text>
+          <Box align="center" my={4}>
+            <Link
+              href="https://github.com/DavidRodriguezHidalgo/relay-hub"
+              target="_blank"
+              style={{ textDecoration: 'none' }}
+            >
+              <Button rightIcon={<ExternalLinkIcon />} colorScheme="teal">
+                Relay Hub on GitHub
+              </Button>
+            </Link>
+          </Box>
+        </Section>
+
         {/* Bio Timeline */}
         <Section delay={0.2}>
           <Heading as="h3" variant="section-title">
