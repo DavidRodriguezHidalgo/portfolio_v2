@@ -136,6 +136,36 @@ const Page = () => {
           </Box>
         </Section>
 
+        {/* Courses */}
+        <Section delay={0.17}>
+          <Heading as="h3" variant="section-title">
+            Courses
+          </Heading>
+          <Box display="flex" justifyContent="space-between" gap={4}>
+            <Text>
+              <Text as="span" fontWeight="bold">
+                AI Fluency for builders
+              </Text>{' '}
+              &middot; Claude Academy
+            </Text>
+            <Text
+              fontSize="sm"
+              color={useColorModeValue('gray.600', 'gray.400')}
+              whiteSpace="nowrap"
+            >
+              Dec 2026
+            </Text>
+          </Box>
+          <Link
+            href="https://academy.claude.com/verify/41868cc5fa1121df1066f806aafa06a4"
+            target="_blank"
+            fontSize="sm"
+            color={useColorModeValue('teal.600', 'teal.200')}
+          >
+            Verify badge <ExternalLinkIcon mx="2px" />
+          </Link>
+        </Section>
+
         {/* Bio Timeline */}
         <Section delay={0.2}>
           <Heading as="h3" variant="section-title">
@@ -160,18 +190,6 @@ const Page = () => {
           <BioSection>
             <BioYear>2022&ndash;present</BioYear>
             Factorial &ndash; full-stack AI engineer
-          </BioSection>
-          <BioSection>
-            <BioYear>2026</BioYear>
-            Claude Academy &ndash; AI Fluency for builders course
-            <Link
-              href="https://academy.claude.com/verify/41868cc5fa1121df1066f806aafa06a4"
-              target="_blank"
-              aria-label="Verify the AI Fluency for builders badge"
-              color={useColorModeValue('teal.600', 'teal.200')}
-            >
-              <ExternalLinkIcon mx={2} />
-            </Link>
           </BioSection>
         </Section>
 
