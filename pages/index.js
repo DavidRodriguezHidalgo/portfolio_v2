@@ -161,6 +161,18 @@ const Page = () => {
             <BioYear>2022&ndash;present</BioYear>
             Factorial &ndash; full-stack AI engineer
           </BioSection>
+          <BioSection>
+            <BioYear>2026</BioYear>
+            AI Fluency for builders &ndash; Claude Academy
+            <Link
+              href="https://academy.claude.com/verify/41868cc5fa1121df1066f806aafa06a4"
+              target="_blank"
+              aria-label="Verify the AI Fluency for builders badge"
+              color={useColorModeValue('teal.600', 'teal.200')}
+            >
+              <ExternalLinkIcon mx={2} />
+            </Link>
+          </BioSection>
         </Section>
 
         {/* Contact */}
