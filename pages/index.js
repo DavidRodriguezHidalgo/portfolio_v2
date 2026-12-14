@@ -163,7 +163,7 @@ const Page = () => {
           </BioSection>
           <BioSection>
             <BioYear>2026</BioYear>
-            AI Fluency for builders &ndash; Claude Academy
+            Claude Academy &ndash; AI Fluency for builders course
             <Link
               href="https://academy.claude.com/verify/41868cc5fa1121df1066f806aafa06a4"
               target="_blank"
